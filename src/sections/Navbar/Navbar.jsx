@@ -61,6 +61,7 @@ import { MdDarkMode, MdLightMode } from 'react-icons/md';
 import { FaHome, FaProjectDiagram, FaUserTie, FaEnvelope, FaCode, FaUser } from 'react-icons/fa';
 
 import { useLocation, useNavigate } from 'react-router-dom';
+import Worlds from '../../common/Worlds';
 
 // ... existing imports ...
 
@@ -244,6 +245,7 @@ const Navbar = () => {
                     />
                 ))}
             </ul>
+            {import.meta.env.DEV && <Worlds />}
 
             <div 
                 className={styles.themeToggle} 

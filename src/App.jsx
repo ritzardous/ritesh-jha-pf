@@ -1,7 +1,7 @@
-import { useState, useEffect, useRef, createContext, useContext } from 'react'
+import { lazy, Suspense, useState, useEffect, useRef, createContext, useContext } from 'react'
 import Lenis from 'lenis'
 import './App.css'
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, matchPath, useLocation } from 'react-router-dom'
 import Hero from './sections/Hero/hero.jsx'
 import ProjectsTeaser from './sections/Projects/ProjectsTeaser.jsx'
 import AllProjects from './pages/AllProjects/AllProjects.jsx'
@@ -20,7 +20,7 @@ import SEO from './common/SEO.jsx'
 import AOS from 'aos'
 import 'aos/dist/aos.css'
 
-// Create context for Lenis
+const Personal = import.meta.env.DEV ? lazy(() => import('./pages/Personal/Personal.jsx')) : null
 const LenisContext = createContext(null)
 
 // ScrollToTop component that uses Lenis
@@ -67,8 +67,13 @@ function ScrollToTop() {
 
 function ConditionalNavbar() {
   const { pathname } = useLocation()
-  if (pathname === '/for-business') return null
+  if (pathname === '/for-business' || (Personal && matchPath('/personal', pathname))) return null
   return <Navbar />
+}
+
+function ConditionalFooter() {
+  const { pathname } = useLocation()
+  return Personal && matchPath('/personal', pathname) ? null : <Footer />
 }
 
 function App() {
@@ -170,12 +175,13 @@ function App() {
           </>
         } />
         
+        {Personal && <Route path="/personal" element={<Suspense fallback={<p>Loading scrapbook…</p>}><Personal /></Suspense>} />}
         <Route path="/projects" element={<AllProjects />} />
         <Route path="/blogs" element={<Blogs />} />
         <Route path="/for-business" element={<BusinessPage />} />
       </Routes>
 
-      <Footer />
+      <ConditionalFooter />
     </BrowserRouter>
     </LenisContext.Provider>
   )

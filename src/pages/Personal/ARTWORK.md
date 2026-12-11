@@ -1,0 +1,26 @@
+# Artwork sources
+
+Original artwork belongs to its respective rights holders. Check permissions before public distribution.
+
+- [RAW](https://cdn.exoticindia.com/images/products/original/book-04-2025/hbm304.jpg)
+- [Spy Stories](https://friendsbook.pk/cdn/shop/files/91dmvMi8xtL._SL1500_1024x1024%402x.jpg?v=1703191915)
+- [The Zero-Cost Mission / The Wily Agent](https://covers.openlibrary.org/b/isbn/9789352779031-L.jpg)
+- [Escape to Nowhere](https://m.media-amazon.com/images/P/9322008105.01.L.jpg)
+- [Inside Nepal / The Walk-In](https://m.media-amazon.com/images/P/9353570131.01.L.jpg)
+- [In the Valley of Shadows](https://m.media-amazon.com/images/P/8183281842.01.L.jpg)
+- [The Beckoning Isle](https://m.media-amazon.com/images/P/8183284914.01.L.jpg)
+- [The Savage Hills](https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1635651373i/59491906.jpg)
+- [The Agency](https://artworks.thetvdb.com/banners/v4/season/2046021/posters/6834dca4067bf.jpg)
+- [The Blacklist](https://artworks.thetvdb.com/banners/seasons/266189-1-4.jpg)
+- [Panchayat](https://image.tmdb.org/t/p/w500/sx3MJ4ATkSoCyqayqco0O6wUqQ2.jpg)
+- [Drishyam](https://m.media-amazon.com/images/M/MV5BMDRlZWFkMjEtYmYyZi00MmE5LWIzMzUtYmM2N2M5Y2UxZDJjXkEyXkFqcGc%40._V1_.jpg)
+- [Drishyam 2](https://panoramastudios.in/wp-content/uploads/2024/11/Drishyam-2-Poster.webp)
+- [Drishyam 3](https://tmv-files-production.s3.ap-south-1.amazonaws.com/articles/2026-02-25/en/5402762465255009bd33e4d67ff1f96e/IMAGE/drishyam%203.jpeg)
+- [Zero Dark Thirty](https://www.limitedruns.com/media/images/productimage-picture-zero-dark-thirty-3-549396.jpg)
+- [Sicario](https://image.tmdb.org/t/p/original/2qiIZSWQa8yHa0k4OBO8UYabz16.jpg)
+- [Dhurandhar](https://beyondbollywood.home.blog/wp-content/uploads/2025/11/20251118_1549055759813151975817143.jpg?w=819)
+- [Dhurandhar: The Revenge](https://harkinsposters.imgix.net/HO00015258_poster?auto=format%2Ccompress&q=80&w=456)
+- [The Family Man](https://m.media-amazon.com/images/M/MV5BOTJjYjk3NTUtZDY2Zi00YTFhLTk3ZWYtNzFiOTc3ZTFlN2EyXkEyXkFqcGc%40._V1_.jpg)
+- [Special Ops](https://assets.gqindia.com/photos/67c04fa5458ab285b67fb8f9/master/w_1600%2Cc_limit/special-ops.jpg)
+- [The Pursuit of Happyness](https://image11.m1905.cn/uploadfile/2008/0911/103914337.jpg)
+- [Mr. Robot](https://artworks.thetvdb.com/banners/v4/season/606757/posters/675339dcc9818.jpg)

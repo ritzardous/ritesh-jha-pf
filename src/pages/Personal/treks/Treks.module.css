@@ -1,0 +1,17 @@
+.trails { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin:22px 0 48px; }
+.trails article { background:white; border:2px solid; border-radius:22px; box-shadow:4px 5px; overflow:hidden; position:relative; }
+.trails img { display:block; width:100%; height:clamp(180px,18vw,245px); object-fit:cover; border-bottom:2px solid; }
+.trails article div { display:grid; grid-template-columns:1fr auto; align-items:center; gap:6px; padding:20px; }
+.trails h3 { font:bold clamp(21px,2.1vw,30px) Georgia,serif; letter-spacing:-.7px; }
+.trails p { font:15px Arial,sans-serif; color:#475b6c; margin:0; }
+.trails a {
+  display:flex; gap:6px; align-items:center; border-radius:30px; border:1.5px solid;
+  background:#ffda67; font:bold 14px Arial,sans-serif; color:inherit; text-decoration:none;
+  padding:10px 14px; grid-column:2; grid-row:1/3;
+}
+.trails .height { position:absolute; top:15px; left:15px; background:#fffaf0; font: bold 13px monospace; }
+.trails a:hover { color:white; background:#192d41; }
+@media(max-width:760px) {
+  .trails { grid-template-columns:1fr; }
+  .trails article div { padding:16px; }
+}

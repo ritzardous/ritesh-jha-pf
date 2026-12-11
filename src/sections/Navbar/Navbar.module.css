@@ -282,3 +282,9 @@
         font-size: 1.2em;
     }
 }
+
+@media (max-width: 768px) {
+    .scrolled:has([aria-haspopup="dialog"]) {
+        width: min(250px, 92vw);
+    }
+}

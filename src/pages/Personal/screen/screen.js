@@ -1,0 +1,16 @@
+export default [
+  { title: 'The Agency', cover: new URL('../covers/the-agency.webp', import.meta.url).href, by: 'Series', status: 'Currently watching' },
+  { title: 'The Blacklist', cover: new URL('../covers/the-blacklist.webp', import.meta.url).href, by: 'Series', status: 'Currently watching' },
+  { title: 'Panchayat', cover: new URL('../covers/panchayat.webp', import.meta.url).href, by: 'Series' },
+  { title: 'Drishyam', cover: new URL('../covers/drishyam.webp', import.meta.url).href, by: 'Film' },
+  { title: 'Drishyam 2', cover: new URL('../covers/drishyam-2.webp', import.meta.url).href, by: 'Film' },
+  { title: 'Drishyam 3', cover: new URL('../covers/drishyam-3.webp', import.meta.url).href, by: 'Film' },
+  { title: 'Zero Dark Thirty', cover: new URL('../covers/zero-dark-thirty.webp', import.meta.url).href, by: 'Film' },
+  { title: 'Sicario', cover: new URL('../covers/sicario.webp', import.meta.url).href, by: 'Film' },
+  { title: 'Dhurandhar', cover: new URL('../covers/dhurandhar.webp', import.meta.url).href, by: 'Film' },
+  { title: 'Dhurandhar: The Revenge', cover: new URL('../covers/dhurandhar-the-revenge.webp', import.meta.url).href, by: 'Film' },
+  { title: 'The Family Man', cover: new URL('../covers/the-family-man.webp', import.meta.url).href, by: 'Series' },
+  { title: 'Special Ops', cover: new URL('../covers/special-ops.webp', import.meta.url).href, by: 'Series' },
+  { title: 'The Pursuit of Happyness', cover: new URL('../covers/the-pursuit-of-happyness.webp', import.meta.url).href, by: 'Film' },
+  { title: 'Mr. Robot', cover: new URL('../covers/mr-robot.webp', import.meta.url).href, by: 'Series' },
+]

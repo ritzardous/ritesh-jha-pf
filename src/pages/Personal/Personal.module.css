@@ -1,0 +1,33 @@
+.page {
+  --text-color: #192d41;
+  color: var(--text-color);
+  background: #fffaf0;
+  min-height: 100vh;
+  font: 16px Arial, sans-serif;
+}
+.hero {
+  text-align: center;
+  background: url('../../common/hills.svg') center bottom / 100% auto no-repeat, linear-gradient(#fffaf0, #ffeac9);
+  height: clamp(365px, 29.16vw, 510px);
+  border-bottom: 2px solid;
+}
+.bar, .collection { width: min(1120px, 91%); margin: auto; }
+.bar { display:flex; align-items:center; justify-content: space-between; padding-top: 24px; }
+.bar strong { font: bold 29px Georgia, serif; letter-spacing: -1.4px; }
+.bar strong span { display: inline; color: #fc633f; margin-left: 5px; }
+.hero h1 {
+  margin: clamp(46px, 4vw, 80px) auto 14px;
+  font: bold clamp(66px, 8vw, 144px)/1 Georgia, serif;
+  letter-spacing: -.07em;
+  text-transform: none;
+}
+.hero em { color: #ed5734; }
+.hero p { color: inherit; font: 18px/1.5 Arial, sans-serif; }
+.collection { padding:38px 0 50px; }
+.collection h2 { text-transform:none; font:bold clamp(25px,3vw,40px) Georgia,serif; letter-spacing:-.05em; }
+@media (max-width:650px) {
+  .hero { height:350px; background-size:575px auto,cover; background-position:left bottom,center; }
+  .bar strong { font-size:21px; }
+  .hero h1 { font-size:min(14vw,72px); margin-top:42px; }
+  .hero p { font-size:15px; padding-inline:12px; }
+}

@@ -1,0 +1,44 @@
+.trigger {
+  display:flex; align-items:center; gap:7px; border:0; margin-left:14px;
+  background:var(--btn-color); color:var(--btn-text-color);
+  border-radius:40px; padding:9px 14px; font:bold 14px Arial,sans-serif;
+}
+.trigger[data-personal=true] {
+  color:#192d41; background:#ffce42; border:2px solid; box-shadow:2px 3px;
+}
+.trigger i {
+  width:16px; height:16px; border:1px solid; border-radius:50%;
+  background:linear-gradient(90deg,currentColor 50%,transparent 50%);
+  transition:transform .35s;
+}
+.trigger:hover i { transform:rotate(180deg); }
+.portal {
+  width:min(660px,92vw); padding:0; border:2px solid #172939; border-radius:25px;
+  color:#192d41; background:#fffaf0;
+}
+.portal[open] { display:grid; grid-template-columns:1fr 1fr; }
+.portal::backdrop { background:#101829a8; backdrop-filter:blur(7px); }
+.portal button {
+  position:absolute; right:12px; top:12px; border:1px solid;
+  display:grid; place-items:center; border-radius:50%; padding:8px; background:white;
+}
+.portal a {
+  width:100%; display:grid; justify-items:center; align-content:center; gap:20px;
+  height:min(350px,42vh); text-decoration:none; color:inherit;
+  font:bold clamp(23px,4vw,32px) Georgia,serif;
+  background:url('./hills.svg') center bottom / 120% auto no-repeat;
+}
+.portal a:first-of-type {
+  font:bold 22px monospace; color:white;
+  background:radial-gradient(#444 1px,transparent 1px) 0 0/15px 15px,#171717;
+}
+.portal a svg { font-size:48px; transition:transform .3s; }
+.portal a:is(:hover,:focus-visible) svg { transform:rotate(-15deg) scale(1.2); }
+.portal small { font:14px monospace; }
+@media(max-width:560px) {
+  .portal[open] { grid-template-columns:1fr; }
+  .portal a { height:min(255px,39vh); gap:12px; background-size:100% auto; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .trigger i, .portal a svg { transition:none; }
+}

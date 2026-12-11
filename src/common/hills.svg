@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 420">
+  <defs>
+    <g id="pine" fill="#164d41"><path d="M0 0l-17 46h8l-15 30h19v18H5V76h19L9 46h8Z"/></g>
+    <g id="flower"><path stroke="#183d38" stroke-width="3" d="M0 0Q-5 25 8 46"/><path d="M0 0C-36-20-12-34 0-10C12-34 36-20 9 0C34 21 6 31 0 9C-8 32-36 18 0 0" fill="#fff9de"/><circle r="6" fill="#ff922e"/></g>
+    <path id="bird" d="M0 0q13-5 20 8q3-14 17-15" fill="none" stroke="#192d41" stroke-width="4" stroke-linecap="round"/>
+  </defs>
+  <g transform="translate(209 185) rotate(-12)">
+    <circle r="81" fill="none" stroke="#ffac16" stroke-width="18" stroke-dasharray="4 21.45"/>
+    <circle r="64" fill="#ffcc37"/>
+    <path d="M-13-7v9M13-7v9M-20 14q20 25 40 0" stroke="#202839" fill="none" stroke-linecap="round" stroke-width="5"/>
+    <path d="M-35 9h6M29 9h6" stroke="#ff8360" stroke-linecap="round" stroke-width="10"/>
+  </g>
+  <use href="#bird" x="1110" y="164"/><use href="#bird" x="1170" y="137"/><use href="#bird" x="1195" y="183"/>
+  <path fill="#b7b4ee" d="M0 194L126 295L225 248L445 361L878 365L1135 247L1190 268L1320 162L1440 236V420H0Z"/>
+  <path fill="#fff9ec" d="M1244 224l76-62 78 48-48-9-12 18-30-23-20 23-11-8Z"/>
+  <path fill="#7198dc" d="M780 395l300-91 94-44 65 30 201-60v190H780Z"/>
+  <path fill="#70be93" d="M0 226Q120 311 298 307T667 381Q840 333 1000 348T1440 251V420H0Z"/>
+  <path fill="#bad957" d="M0 320Q140 288 367 353T894 358Q1211 293 1440 366V420H0Z"/>
+  <path fill="#ffe49b" d="M710 420Q920 377 733 368Q641 362 765 348Q590 360 721 376Q820 387 560 420Z"/>
+  <path fill="#28956c" d="M0 292Q249 326 450 420H0ZM934 420Q1246 321 1440 306V420Z"/>
+  <use href="#pine" transform="translate(76 202) scale(1.6)"/><use href="#pine" transform="translate(134 263)"/>
+  <use href="#pine" transform="translate(1300 257) scale(1.2)"/><use href="#pine" transform="translate(1366 192) scale(1.9)"/>
+  <use href="#flower" transform="translate(191 391) rotate(-14)"/><use href="#flower" transform="translate(235 400) scale(.65)"/>
+  <use href="#flower" transform="translate(1189 390) rotate(24)"/><use href="#flower" transform="translate(1288 410)"/>
+  <path stroke="#fbe768" stroke-width="7" stroke-linecap="round" d="M39 372l6-8m8 9 7-7m300 30 6-6m714 11 6-8m287-11 5-8m7 6 8-6"/>
+</svg>
