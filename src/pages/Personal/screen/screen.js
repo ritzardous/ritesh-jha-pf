@@ -1,6 +1,12 @@
 export default [
   { title: 'The Agency', cover: new URL('../covers/the-agency.webp', import.meta.url).href, by: 'Series', status: 'Currently watching' },
   { title: 'The Blacklist', cover: new URL('../covers/the-blacklist.webp', import.meta.url).href, by: 'Series', status: 'Currently watching' },
+  { title: 'The Imitation Game', cover: new URL('../covers/the-imitation-game.webp', import.meta.url).href, by: 'Film' },
+  { title: 'The Social Network', cover: new URL('../covers/the-social-network.webp', import.meta.url).href, by: 'Film' },
+  { title: '3 Idiots', cover: new URL('../covers/3-idiots.webp', import.meta.url).href, by: 'Film' },
+  { title: 'Sam Bahadur', cover: new URL('../covers/sam-bahadur.webp', import.meta.url).href, by: 'Film' },
+  { title: 'Uri: The Surgical Strike', cover: new URL('../covers/uri-the-surgical-strike.webp', import.meta.url).href, by: 'Film' },
+  { title: 'Article 370', cover: new URL('../covers/article-370.webp', import.meta.url).href, by: 'Film' },
   { title: 'Panchayat', cover: new URL('../covers/panchayat.webp', import.meta.url).href, by: 'Series' },
   { title: 'Drishyam', cover: new URL('../covers/drishyam.webp', import.meta.url).href, by: 'Film' },
   { title: 'Drishyam 2', cover: new URL('../covers/drishyam-2.webp', import.meta.url).href, by: 'Film' },
